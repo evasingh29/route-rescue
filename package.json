@@ -1,0 +1,8 @@
+{
+  "name": "route-rescue",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix frontend run build && npm --prefix backend run build",
+    "start": "node backend/dist/backend/src/server.js --production"
+  }
+}
